@@ -1,0 +1,126 @@
+/* =========================================================
+   1. RESET & GLOBAL STYLES (Soft Alabaster & Clean Fonts)
+   ========================================================= */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FBFBF9; /* Soft Alabaster Background */
+    color: #1A1A1A;            /* Deep Charcoal Text */
+    min-height: 100vh;
+}
+
+/* =========================================================
+   2. NAVBAR (Sleek and Minimalist)
+   ========================================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #E8C5C8; /* Subtle Blush Pink Border */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-tag {
+    font-size: 0.9rem;
+    color: #E8C5C8; /* Blush Pink */
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* =========================================================
+   3. HERO SECTION (Spacious and Welcoming)
+   ========================================================= */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #ffffff, #FBFBF9);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 300; /* Thin, elegant text weight */
+    letter-spacing: 1px;
+}
+
+.hero p {
+    color: #666666;
+    font-size: 1.1rem;
+}
+
+/* =========================================================
+   4. PRODUCT GRID (Your Clean Flexbox Layout)
+   ========================================================= */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px; /* Elegant breathing room between bags */
+    padding: 20px 40px 80px 40px;
+}
+
+/* =========================================================
+   5. INDIVIDUAL PRODUCT CARD 
+   ========================================================= */
+.bag-card {
+    display: flex;
+    flex-direction: column; /* Stacks image, text, and button cleanly */
+    align-items: center;
+    width: 300px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* For smooth interactive lift */
+}
+
+/* When a customer hovers over a handbag card */
+.bag-card:hover {
+    transform: translateY(-5px); /* Gentle lift effect */
+    box-shadow: 0 12px 24px rgba(232, 197, 200, 0.25); /* Subtle blush pink glow */
+}
+
+.bag-card img {
+    transition: transform 0.3s ease;
+}
+
+.bag-card:hover img {
+    transform: scale(1.02); /* Very subtle image zoom on hover */
+}
+
+/* =========================================================
+   6. THE CONVERTING BUTTON (Champagne Gold Action Trigger)
+   ========================================================= */
+.buy-btn {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #D4AF37; /* Champagne Gold */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: auto; /* Keeps the button locked at the very bottom of the card */
+    transition: background-color 0.2s ease;
+}
+
+/* Smooth color transition when hovering over the action button */
+.buy-btn:hover {
+    background-color: #B8952E; /* Deepens slightly to give a click response */
+}
